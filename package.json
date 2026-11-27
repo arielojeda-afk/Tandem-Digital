@@ -4,7 +4,10 @@
   "private": true,
   "description": "Tándem · experiencia digital de onboarding (LUPE)",
   "scripts": {
+    "dev": "node build.mjs && node server.mjs",
+    "start": "node server.mjs",
     "build": "node build.mjs",
+    "lint": "tsc --noEmit -p .",
     "typecheck": "tsc --noEmit -p .",
     "test": "node build.mjs --tests && node --test dist-tests/*.mjs"
   },
